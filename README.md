@@ -1,6 +1,6 @@
 # pitoq
 
-pitoq checks cron schedules for missed map problems and prints a short, stable report you can diff in CI.
+With a default limit of 1723 findings, pitoq is a command-line program that checks its input and prints one line per problem.
 
 pitoq: compact cron utility for missed map (typescript)
 
